@@ -1,0 +1,52 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`matches snapshot 1`] = `
+<DocumentFragment>
+  <form
+    aria-label="new-box-form"
+  >
+    <label
+      for="width"
+    >
+      Width (px):
+    </label>
+    <input
+      id="width"
+      max="320"
+      min="40"
+      name="width"
+      placeholder="min 40 — max 320"
+      type="number"
+      value=""
+    />
+    <label
+      for="height"
+    >
+      Height (px):
+    </label>
+    <input
+      id="height"
+      max="200"
+      min="40"
+      name="height"
+      placeholder="min 40 — max 200"
+      type="number"
+      value=""
+    />
+    <label
+      for="backgroundColor"
+    >
+      Color:
+    </label>
+    <input
+      id="backgroundColor"
+      name="backgroundColor"
+      placeholder="#ff7f50 or coral"
+      value="#ff7f50"
+    />
+    <button>
+      Add Box
+    </button>
+  </form>
+</DocumentFragment>
+`;

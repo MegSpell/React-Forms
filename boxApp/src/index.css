@@ -1,0 +1,139 @@
+/* ---------- Theme & Base ---------- */
+:root {
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --ink: #2d3748;
+  --muted: #718096;
+  --blue: #2b6cb0;
+  --blue-600: #2c5282;
+  --danger: #e53e3e;
+  --danger-600: #c53030;
+  --shadow: 0 8px 24px rgba(0,0,0,.08);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans",
+               "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji", sans-serif;
+}
+
+/* ---------- App Shell ---------- */
+main {
+  max-width: 880px;
+  margin: 2.5rem auto;
+  padding: 1.5rem;
+  background: var(--card);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--blue);
+}
+
+/* ---------- Form ---------- */
+form {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: .65rem .9rem;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+form label { color: var(--muted); font-weight: 600; }
+form input {
+  width: 100%;
+  padding: .55rem .7rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  outline: none;
+  transition: box-shadow .15s ease, border-color .15s ease;
+  background: #fff;
+}
+form input:focus { border-color: var(--blue); box-shadow: 0 0 0 4px rgba(43,108,176,.12); }
+form button {
+  grid-column: 1 / -1;
+  justify-self: start;
+  background: var(--blue);
+  color: #fff;
+  border: 0;
+  border-radius: 10px;
+  padding: .55rem 1rem;
+  cursor: pointer;
+  font-weight: 700;
+  letter-spacing: .01em;
+  transition: transform .05s ease, background .15s ease, box-shadow .15s ease;
+  box-shadow: 0 2px 8px rgba(43,108,176,.25);
+}
+form button:hover { background: var(--blue-600); }
+form button:active { transform: translateY(1px); }
+
+/* ---------- Boxes Layout ---------- */
+.boxes {
+  display: flex;
+  flex-direction: column; /* ✅ one box per row */
+  gap: 0.75rem;
+}
+
+/* Each box wrapper card */
+.BoxWrap {
+  position: relative;
+  width: 100%;                      /* fill available row */
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #edf2f7;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0,0,0,.06);
+  transition: box-shadow .15s ease, transform .15s ease, border-color .15s ease;
+  overflow: visible;                 /* ✅ no scrollbars inside */
+}
+.BoxWrap:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+  border-color: #e2e8f0;
+}
+
+/* The colorful rectangle (fixed size from inline styles) */
+.Box {
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.25);
+  transition: transform .15s ease;
+  margin: 0.5rem auto 0;            /* ✅ center horizontally in card */
+}
+.BoxWrap:hover .Box { transform: scale(1.01); }
+
+/* Remove button (the “X”) */
+.BoxWrap button {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 1;
+  border: 0;
+  background: var(--danger);
+  color: #fff;
+  padding: .35rem .6rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: 0 2px 6px rgba(229,62,62,.25);
+  transition: background .15s ease, transform .05s ease;
+}
+.BoxWrap button:hover { background: var(--danger-600); }
+.BoxWrap button:active { transform: translateY(1px); }
+
+/* ---------- Small Screens ---------- */
+@media (max-width: 640px) {
+  form { grid-template-columns: 1fr; }
+  form button { justify-self: stretch; }
+}

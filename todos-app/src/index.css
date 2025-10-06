@@ -1,0 +1,169 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, sans-serif;
+  background: #f6f7fb;
+  color: #333;
+}
+
+main {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #2b6cb0;
+}
+
+/* Form styles */
+form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+form input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+form button {
+  background: #2b6cb0; /* deep blue for Add button */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+form button:hover {
+  background: #2c5282;
+}
+
+/* Todo list */
+ul[aria-label="todos"] {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.TodoItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #edf2f7;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+}
+
+.TodoTask {
+  flex: 1;
+  font-size: 1rem;
+}
+
+/* Action buttons inside todos */
+.TodoActions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Edit button */
+.TodoActions .edit-btn {
+  background: #3182ce; /* lighter blue */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+
+.TodoActions .edit-btn:hover {
+  background: #2b6cb0;
+}
+
+/* Delete button */
+.TodoActions .delete-btn {
+  background: #e53e3e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+
+.TodoActions .delete-btn:hover {
+  background: #c53030;
+}
+
+/* Edit mode */
+.TodoEditForm {
+  display: flex;
+  flex: 1;
+  gap: 0.5rem;
+}
+
+.TodoEditForm input {
+  flex: 1;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.TodoEditForm button {
+  background: #2b6cb0;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 0.8rem;
+  cursor: pointer;
+}
+
+.TodoEditForm button:hover {
+  background: #2c5282;
+}
+
+/* Screen reader only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+
+/* Completed todos */
+.TodoItem.completed .TodoTask {
+  text-decoration: line-through;
+  color: #718096; /* gray */
+}
+
+/* Toggle button */
+.TodoActions .toggle-btn {
+  background: #38a169; /* green */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+
+.TodoActions .toggle-btn:hover {
+  background: #2f855a;
+}

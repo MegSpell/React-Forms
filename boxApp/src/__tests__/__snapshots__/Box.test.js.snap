@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`matches snapshot 1`] = `
+<DocumentFragment>
+  <div
+    class="BoxWrap"
+  >
+    <div
+      class="Box"
+      style="width: 100px; height: 80px; background-color: coral;"
+      title="100x80-coral"
+    />
+    <button
+      aria-label="remove-test"
+    >
+      X
+    </button>
+  </div>
+</DocumentFragment>
+`;

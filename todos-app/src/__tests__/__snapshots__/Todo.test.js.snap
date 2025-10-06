@@ -1,0 +1,37 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`matches snapshot 1`] = `
+<DocumentFragment>
+  <li
+    class="TodoItem "
+  >
+    <div
+      class="TodoTask"
+      title="Walk dogs"
+    >
+      Walk dogs
+    </div>
+    <div
+      class="TodoActions"
+    >
+      <button
+        class="toggle-btn"
+      >
+        Done
+      </button>
+      <button
+        aria-label="edit-t1"
+        class="edit-btn"
+      >
+        Edit
+      </button>
+      <button
+        aria-label="remove-t1"
+        class="delete-btn"
+      >
+        X
+      </button>
+    </div>
+  </li>
+</DocumentFragment>
+`;
